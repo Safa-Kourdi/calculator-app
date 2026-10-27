@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+}
+
+.calculator {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.title {
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* INPUTS */
+.inputs {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.inputs label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.inputs input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  width: 150px;
+}
+
+/* BUTTONS */
+.buttons-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #444;
+  border-radius: 12px;
+  padding: 20px;
+  background: #ffffff90;
+  margin-bottom: 20px;
+}
+
+.buttons-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  flex: 1;
+  min-width: 120px;
+  padding: 12px;
+  border: 1px solid #888;
+  border-radius: 8px;
+  background: teal;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: darkslategray;
+}
+
+/* RESULTS */
+.results-box {
+  background: #fff;
+  border: 2px solid teal;
+  border-radius: 12px;
+  padding: 15px 25px;
+  text-align: center;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+}
+
+.results-box h3 {
+  margin: 0 0 10px;
+  color: #222;
+}
+
+.results-box p {
+  font-size: 22px;
+  font-weight: bold;
+  color: teal;
+  margin: 0;
+}
